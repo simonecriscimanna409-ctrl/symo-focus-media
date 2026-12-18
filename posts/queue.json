@@ -1,0 +1,95 @@
+{
+  "queue": [
+    {
+      "id": "trading",
+      "file": "posts/q_trading.jpg",
+      "status": "pending",
+      "caption": "Il piano lo scrivi quando nessuno ti guarda.\n\nLa disciplina non succede sul palco. Succede alla scrivania, la sera prima, quando potresti fare altro e invece scegli di prepararti.\n\nSalva questo post per la prossima sera in cui ti viene voglia di saltare la preparazione.\n\n#disciplina #mindset #focus",
+      "alt_text": "Scrivania di notte con monitor, libro e agenda di pianificazione"
+    },
+    {
+      "id": "diavolo",
+      "file": "posts/q_diavolo.jpg",
+      "status": "pending",
+      "caption": "Il diavolo non ti tenta. Aspetta solo che ti fermi.\n\nNon è la tentazione a fregarti. È la pausa. Il giorno che ti fermi un attimo di troppo, lui è già seduto al tavolo.\n\nScrivi nei commenti cosa fai per non fermarti mai davvero.\n\n#disciplina #mindset #costanza",
+      "alt_text": "Dipinto di una figura demoniaca seduta a un tavolo davanti a un uomo in abiti scuri"
+    },
+    {
+      "id": "luna",
+      "file": "posts/q_luna.jpg",
+      "status": "pending",
+      "caption": "Nessuno applaude la luna.\n\nNon ha bisogno di pubblico per esserci ogni notte. Fa il suo lavoro anche quando nessuno guarda in alto.\n\nDimmi nei commenti: lavori anche quando non ti vede nessuno?\n\n#disciplina #mindset #focus",
+      "alt_text": "Luna piena tra le nuvole sopra una cresta rocciosa di notte"
+    },
+    {
+      "id": "colosseo",
+      "file": "posts/q_colosseo.jpg",
+      "status": "pending",
+      "caption": "Anche in rovina, continua a incutere rispetto.\n\nDuemila anni di crolli, terremoti, saccheggi. È ancora in piedi, e nessuno passa senza fermarsi a guardarlo.\n\nScrivi nei commenti cosa stai costruendo che durerà più di te.\n\n#disciplina #mindset #costanza",
+      "alt_text": "Vista dal basso del Colosseo di Roma in bianco e nero"
+    },
+    {
+      "id": "moto",
+      "file": "posts/q_moto.jpg",
+      "status": "pending",
+      "caption": "Chi corre con te all'alba, ti vuole vincente.\n\nGuarda chi si sveglia presto con te, chi fa fatica al tuo fianco senza lamentarsi. Quelli lì tienteli stretti.\n\nTagga chi corre con te all'alba.\n\n#disciplina #mindset #squadra",
+      "alt_text": "Due persone con moto da cross in un campo all'alba"
+    },
+    {
+      "id": "spartano",
+      "file": "posts/q_spartano.jpg",
+      "status": "pending",
+      "caption": "Un guerriero non cerca guerre.\n\nNon ha bisogno di dimostrare niente a nessuno. Quando la battaglia arriva, lui la chiude e basta.\n\nScrivi nei commenti la battaglia che stai per chiudere.\n\n#disciplina #mindset #mentalitàvincente",
+      "alt_text": "Illustrazione di un elmo spartano in bianco e nero, profilo laterale"
+    },
+    {
+      "id": "centurione",
+      "file": "posts/q_centurione.jpg",
+      "status": "pending",
+      "caption": "Il rispetto non si chiede.\n\nChi lo chiede a parole di solito non ce l'ha ancora. Chi lo impone, non ha bisogno di dirlo.\n\nDimmi nei commenti: lo chiedi o te lo guadagni?\n\n#disciplina #mindset #leadership",
+      "alt_text": "Statua di un centurione romano con il braccio alzato su sfondo nero"
+    },
+    {
+      "id": "elmoali",
+      "file": "posts/q_elmoali.jpg",
+      "status": "pending",
+      "caption": "Chi vola in alto viene guardato dal basso.\n\nPiù sali, più occhi ti seguono, e non tutti per applaudirti. Vola comunque.\n\nScrivi nei commenti chi ti guarda dal basso ultimamente.\n\n#disciplina #mindset #focus",
+      "alt_text": "Statua di un elmo alato ripresa dal basso, grana fotografica marcata"
+    },
+    {
+      "id": "lupiene",
+      "file": "posts/q_lupiene.jpg",
+      "status": "pending",
+      "caption": "Non conta quanti sono contro di te.\n\nConta chi hai al fianco quando il numero gioca contro. Un branco vero non si conta, si sente.\n\nTagga chi hai al fianco nei momenti difficili.\n\n#disciplina #mindset #squadra",
+      "alt_text": "Branco di lupi visto da dietro con iene sullo sfondo, bianco e nero"
+    },
+    {
+      "id": "leone",
+      "file": "posts/q_leone.jpg",
+      "status": "pending",
+      "caption": "Il leone non ruggisce per paura.\n\nNon ha niente da dimostrare quando cammina. Il ruggito non è difesa, è solo quello che è.\n\nScrivi nei commenti quando hai smesso di dover dimostrare qualcosa.\n\n#disciplina #mindset #mentalitàvincente",
+      "alt_text": "Leone che cammina verso la camera, sguardo intenso, bianco e nero"
+    },
+    {
+      "id": "lupodenti",
+      "file": "posts/q_lupodenti.jpg",
+      "status": "pending",
+      "caption": "La calma non è debolezza.\n\nÈ il secondo prima che tutto cambi. Chi la scambia per arrendevolezza di solito lo scopre tardi.\n\nDimmi nei commenti: resti calmo prima di agire, o esplodi subito?\n\n#disciplina #mindset #focus",
+      "alt_text": "Lupo che ringhia mostrando i denti, primo piano in bianco e nero"
+    },
+    {
+      "id": "lupombra",
+      "file": "posts/q_lupombra.jpg",
+      "status": "pending",
+      "caption": "Osserva tutto. Mostrati solo quando serve.\n\nNon tutto merita una reazione. Chi parla sempre si consuma. Chi osserva, sceglie il momento giusto.\n\nScrivi nei commenti l'ultima volta che hai aspettato il momento giusto invece di reagire subito.\n\n#disciplina #mindset #focus",
+      "alt_text": "Lupo che osserva da un angolo d'ombra, bianco e nero"
+    },
+    {
+      "id": "falco",
+      "file": "posts/q_falco.jpg",
+      "status": "pending",
+      "caption": "Un falco non insegue tutto ciò che si muove.\n\nHa una vista perfetta e la usa per scegliere, non per rincorrere ogni distrazione. Fai lo stesso con il tuo tempo.\n\nScrivi nei commenti cosa hai smesso di inseguire quest'anno.\n\n#disciplina #mindset #focus",
+      "alt_text": "Falco pellegrino su un ramo contro un muro di mattoni, bianco e nero"
+    }
+  ]
+}
