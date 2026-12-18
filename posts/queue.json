@@ -21,7 +21,9 @@
     {
       "id": "luna",
       "file": "posts/q_luna.jpg",
-      "status": "pending",
+      "status": "published",
+      "published_at": "2026-12-18T21:09:11+00:00",
+      "permalink": "https://www.instagram.com/p/DhGr0ZqGTXi/",
       "caption": "Nessuno applaude la luna.\n\nNon ha bisogno di pubblico per esserci ogni notte. Fa il suo lavoro anche quando nessuno guarda in alto.\n\nDimmi nei commenti: lavori anche quando non ti vede nessuno?\n\n#disciplina #mindset #focus",
       "alt_text": "Luna piena tra le nuvole sopra una cresta rocciosa di notte"
     },
