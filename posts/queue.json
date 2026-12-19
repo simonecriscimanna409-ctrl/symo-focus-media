@@ -48,7 +48,9 @@
     {
       "id": "spartano",
       "file": "posts/q_spartano.jpg",
-      "status": "pending",
+      "status": "published",
+      "published_at": "2026-12-19T12:09:53+00:00",
+      "permalink": "https://www.instagram.com/p/DhIS4dpIbRH/",
       "caption": "Un guerriero non cerca guerre.\n\nNon ha bisogno di dimostrare niente a nessuno. Quando la battaglia arriva, lui la chiude e basta.\n\nScrivi nei commenti la battaglia che stai per chiudere.\n\n#disciplina #mindset #mentalitàvincente",
       "alt_text": "Illustrazione di un elmo spartano in bianco e nero, profilo laterale"
     },
