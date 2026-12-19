@@ -30,7 +30,9 @@
     {
       "id": "colosseo",
       "file": "posts/q_colosseo.jpg",
-      "status": "pending",
+      "status": "published",
+      "published_at": "2026-12-19T06:09:38+00:00",
+      "permalink": "https://www.instagram.com/p/DhHpqPEkUFb/",
       "caption": "Anche in rovina, continua a incutere rispetto.\n\nDuemila anni di crolli, terremoti, saccheggi. È ancora in piedi, e nessuno passa senza fermarsi a guardarlo.\n\nScrivi nei commenti cosa stai costruendo che durerà più di te.\n\n#disciplina #mindset #costanza",
       "alt_text": "Vista dal basso del Colosseo di Roma in bianco e nero"
     },
