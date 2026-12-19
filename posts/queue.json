@@ -39,7 +39,9 @@
     {
       "id": "moto",
       "file": "posts/q_moto.jpg",
-      "status": "pending",
+      "status": "published",
+      "published_at": "2026-12-19T09:09:31+00:00",
+      "permalink": "https://www.instagram.com/p/DhH-P8EFb-a/",
       "caption": "Chi corre con te all'alba, ti vuole vincente.\n\nGuarda chi si sveglia presto con te, chi fa fatica al tuo fianco senza lamentarsi. Quelli lì tienteli stretti.\n\nTagga chi corre con te all'alba.\n\n#disciplina #mindset #squadra",
       "alt_text": "Due persone con moto da cross in un campo all'alba"
     },
