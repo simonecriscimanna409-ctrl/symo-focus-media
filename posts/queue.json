@@ -66,9 +66,11 @@
     {
       "id": "elmoali",
       "file": "posts/q_elmoali.jpg",
-      "status": "pending",
+      "status": "published",
       "caption": "Chi vola in alto viene guardato dal basso.\n\nPiù sali, più occhi ti seguono, e non tutti per applaudirti. Vola comunque.\n\nScrivi nei commenti chi ti guarda dal basso ultimamente.\n\n#disciplina #mindset #focus",
-      "alt_text": "Statua di un elmo alato ripresa dal basso, grana fotografica marcata"
+      "alt_text": "Statua di un elmo alato ripresa dal basso, grana fotografica marcata",
+      "published_at": "2026-12-19T18:09:10+00:00",
+      "permalink": "https://www.instagram.com/p/DhI8A5koRlw/"
     },
     {
       "id": "lupiene",
