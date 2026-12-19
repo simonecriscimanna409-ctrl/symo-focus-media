@@ -57,9 +57,11 @@
     {
       "id": "centurione",
       "file": "posts/q_centurione.jpg",
-      "status": "pending",
+      "status": "published",
       "caption": "Il rispetto non si chiede.\n\nChi lo chiede a parole di solito non ce l'ha ancora. Chi lo impone, non ha bisogno di dirlo.\n\nDimmi nei commenti: lo chiedi o te lo guadagni?\n\n#disciplina #mindset #leadership",
-      "alt_text": "Statua di un centurione romano con il braccio alzato su sfondo nero"
+      "alt_text": "Statua di un centurione romano con il braccio alzato su sfondo nero",
+      "published_at": "2026-12-19T15:09:11+00:00",
+      "permalink": "https://www.instagram.com/p/DhInavclP7K/"
     },
     {
       "id": "elmoali",
