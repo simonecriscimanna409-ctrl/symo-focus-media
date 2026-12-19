@@ -75,9 +75,11 @@
     {
       "id": "lupiene",
       "file": "posts/q_lupiene.jpg",
-      "status": "pending",
+      "status": "published",
       "caption": "Non conta quanti sono contro di te.\n\nConta chi hai al fianco quando il numero gioca contro. Un branco vero non si conta, si sente.\n\nTagga chi hai al fianco nei momenti difficili.\n\n#disciplina #mindset #squadra",
-      "alt_text": "Branco di lupi visto da dietro con iene sullo sfondo, bianco e nero"
+      "alt_text": "Branco di lupi visto da dietro con iene sullo sfondo, bianco e nero",
+      "published_at": "2026-12-19T21:09:27+00:00",
+      "permalink": "https://www.instagram.com/p/DhJQpEQGcbc/"
     },
     {
       "id": "leone",
