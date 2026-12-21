@@ -108,6 +108,76 @@
       "status": "pending",
       "caption": "Un falco non insegue tutto ciò che si muove.\n\nHa una vista perfetta e la usa per scegliere, non per rincorrere ogni distrazione. Fai lo stesso con il tuo tempo.\n\nScrivi nei commenti cosa hai smesso di inseguire quest'anno.\n\n#disciplina #mindset #focus",
       "alt_text": "Falco pellegrino su un ramo contro un muro di mattoni, bianco e nero"
+    },
+    {
+      "id": "jetski",
+      "file": "posts/q2_jetski.jpg",
+      "status": "pending",
+      "caption": "La scia di qualcun altro non ti porta dove vuoi andare tu.\n\nSeguire chi è già passato di lì è comodo, ma ti lascia sempre un passo indietro. La tua strada non è ancora tracciata: tocca a te aprirla, acqua aperta, senza garanzie.\n\nScrivi nei commenti che strada stai aprendo da solo in questo momento.\n\n#disciplina #mindset #focus\n",
+      "alt_text": "Moto d'acqua che taglia l'acqua aperta lasciando una scia dritta"
+    },
+    {
+      "id": "boxer_shadow",
+      "file": "posts/q2_boxer_shadow.jpg",
+      "status": "pending",
+      "caption": "Il primo avversario di oggi non ha un nome. Sei tu, un minuto fa.\n\nPrima di qualunque sfida vera c'è un round che nessuno vede: quello contro la voglia di rimandare. Chi lo perde lì, lo perde ovunque.\n\nDimmi nei commenti: hai già vinto il tuo primo round di oggi?\n\n#disciplina #mindset #costanza\n",
+      "alt_text": "Silhouette di un pugile in ombra proiettata su un muro"
+    },
+    {
+      "id": "eagle",
+      "file": "posts/q2_eagle.jpg",
+      "status": "pending",
+      "caption": "Nessuno ti regala lo spazio per volare.\n\nL'aquila non aspetta il permesso per alzarsi. Trova la corrente e la prende. La libertà che cerchi funziona allo stesso modo: non te la concede nessuno, te la prendi con le tue scelte.\n\nScrivi nei commenti cosa faresti oggi se nessuno potesse fermarti.\n\n#disciplina #mindset #focus\n",
+      "alt_text": "Aquila in volo con le ali spiegate contro il cielo"
+    },
+    {
+      "id": "lion_statues",
+      "file": "posts/q2_lion_statues.jpg",
+      "status": "pending",
+      "caption": "Non serve alzare la voce per farsi rispettare.\n\nDue leoni di pietra, immobili da secoli, e nessuno osa avvicinarsi senza guardarli due volte. Il rispetto vero non si urla: si costruisce, poi semplicemente c'è.\n\nScrivi nei commenti: preferisci essere temuto o rispettato?\n\n#disciplina #mindset #leadership\n",
+      "alt_text": "Statue di leoni di pietra all'ingresso di un edificio, con una persona accanto"
+    },
+    {
+      "id": "perseus_medusa",
+      "file": "posts/q2_perseus_medusa.jpg",
+      "status": "pending",
+      "caption": "La tua Medusa non è là fuori. È la paura di ieri.\n\nPerseo non ha combattuto un mostro a caso: ha affrontato quello che pietrificava chiunque altro. Il tuo ostacolo più grande oggi è probabilmente un ricordo travestito da pericolo.\n\nScrivi nei commenti qual è la tua Medusa, quella che eviti di guardare.\n\n#disciplina #mindset #mentalitàvincente\n",
+      "alt_text": "Statua classica di Perseo che regge la testa di Medusa"
+    },
+    {
+      "id": "boxer_sitting",
+      "file": "posts/q2_boxer_sitting.jpg",
+      "status": "pending",
+      "caption": "Nessuno vede i momenti in cui ti sei quasi arreso.\n\nLe foto mostrano solo la vittoria. Non mostrano i minuti seduto per terra, senza fiato, a un passo dal fermarti davvero. Quelli sono i momenti che contano di più.\n\nScrivi nei commenti l'ultima volta che ti sei quasi arreso e non l'hai fatto.\n\n#disciplina #mindset #costanza\n",
+      "alt_text": "Pugile seduto a terra in palestra, esausto dopo l'allenamento"
+    },
+    {
+      "id": "surfer_wave",
+      "file": "posts/q2_surfer_wave.jpg",
+      "status": "pending",
+      "caption": "Non evitare il caos. Impara a starci dentro.\n\nDentro un'onda che si chiude non puoi controllare niente, tranne te stesso. Non è questione di evitare i momenti difficili: è questione di restare lucido mentre ci sei dentro.\n\nDimmi nei commenti qual è il tuo \"dentro l'onda\" di questo periodo.\n\n#disciplina #mindset #focus\n",
+      "alt_text": "Surfista dentro il tubo di un'onda che si chiude"
+    },
+    {
+      "id": "lighthouse_hoodie",
+      "file": "posts/q2_lighthouse_hoodie.jpg",
+      "status": "pending",
+      "caption": "La direzione giusta si vede solo al buio.\n\nDi giorno un faro è solo una torre. È nella notte più fitta che la sua luce conta davvero. Lo stesso vale per la tua disciplina: non serve quando è facile, serve quando non vedi niente.\n\nScrivi nei commenti il momento buio in cui la disciplina ti ha indicato la strada.\n\n#disciplina #mindset #focus\n",
+      "alt_text": "Figura incappucciata di spalle davanti al fascio di luce di un faro"
+    },
+    {
+      "id": "lion_resting",
+      "file": "posts/q2_lion_resting.jpg",
+      "status": "pending",
+      "caption": "La forza vera non ha fretta di mostrarsi.\n\nIl leone riposa la maggior parte della giornata. Non deve dimostrare niente a nessuno: quando si muove, si muove per un motivo. Smettila di confondere il rumore con la forza.\n\nScrivi nei commenti: ti senti più leone riposato o leone che deve sempre ruggire?\n\n#disciplina #mindset #mentalitàvincente\n",
+      "alt_text": "Leone disteso e a riposo nella savana"
+    },
+    {
+      "id": "wolf_snarl",
+      "file": "posts/q2_wolf_snarl.jpg",
+      "status": "pending",
+      "caption": "Stai calmo. Ma non scambiarlo per debolezza.\n\nIl lupo non ringhia per primo. Ringhia quando è il momento, e lo fa senza esitazione. La calma che porti in giro ogni giorno non è arrendevolezza: è controllo.\n\nScrivi nei commenti dove ti serve più calma, non più rabbia.\n\n#disciplina #mindset #focus\n",
+      "alt_text": "Lupo che ringhia mostrando i denti"
     }
   ]
 }
