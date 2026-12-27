@@ -255,6 +255,14 @@
       "scheduled_for": "2027-01-03T20:45 Europe/Rome",
       "caption": "Dagli spalti sono tutti bravi.\n\nMandalo a chi sta combattendo adesso.\n\n#mindset #disciplina #costanza",
       "alt_text": "Gladiatore con l'elmo a testa bassa, con la frase di Theodore Roosevelt: Non è il critico che conta. Il merito è di chi sta nell'arena."
+    },
+    {
+      "id": "orologi-tempo",
+      "file": "posts/s_orologi-tempo.jpg",
+      "status": "scheduled",
+      "scheduled_for": "2027-01-05T20:45 Europe/Rome",
+      "caption": "Tutto il resto si può rifare.\n\nOggi a cosa hai dato il tuo tempo?\n\n#focus #disciplina #mindset",
+      "alt_text": "Due orologi e un telefono su una scrivania, con la scritta: Il tempo è l'unica cosa che non ricompri."
     }
   ]
 }
