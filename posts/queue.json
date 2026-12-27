@@ -212,8 +212,10 @@
     {
       "id": "quad-branco",
       "file": "posts/s_quad-branco.jpg",
-      "status": "scheduled",
+      "status": "published",
       "scheduled_for": "2026-12-27T20:45 Europe/Rome",
+      "published_at": "2026-12-27T19:46:07+00:00",
+      "permalink": "https://www.instagram.com/p/DhdtdmTGb5C/",
       "caption": "Pochi, ma veri.\n\nMandalo a chi arriva sempre.\n\n#mindset #lealtà #disciplina",
       "alt_text": "Gruppo di persone incappucciate su quad lungo un sentiero, con la scritta: Pochi. Ma se chiamo, arrivano tutti."
     },
