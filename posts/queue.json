@@ -154,9 +154,10 @@
     {
       "id": "surfer_wave",
       "file": "posts/q2_surfer_wave.jpg",
-      "status": "pending",
+      "status": "replaced",
       "caption": "Non evitare il caos. Impara a starci dentro.\n\nDentro un'onda che si chiude non puoi controllare niente, tranne te stesso. Non è questione di evitare i momenti difficili: è questione di restare lucido mentre ci sei dentro.\n\nDimmi nei commenti qual è il tuo \"dentro l'onda\" di questo periodo.\n\n#disciplina #mindset #focus\n",
-      "alt_text": "Surfista dentro il tubo di un'onda che si chiude"
+      "alt_text": "Surfista dentro il tubo di un'onda che si chiude",
+      "replaced_by": "onda-osare"
     },
     {
       "id": "lighthouse_hoodie",
@@ -263,6 +264,14 @@
       "scheduled_for": "2027-01-05T20:45 Europe/Rome",
       "caption": "Tutto il resto si può rifare.\n\nOggi a cosa hai dato il tuo tempo?\n\n#focus #disciplina #mindset",
       "alt_text": "Due orologi e un telefono su una scrivania, con la scritta: Il tempo è l'unica cosa che non ricompri."
+    },
+    {
+      "id": "onda-osare",
+      "file": "posts/s_onda-osare.jpg",
+      "status": "scheduled",
+      "scheduled_for": "2027-01-07T20:45 Europe/Rome",
+      "caption": "L'onda non diventa più piccola se aspetti.\n\nCosa stai rimandando per paura?\n\n#mindset #disciplina #focus",
+      "alt_text": "Surfista dentro una grande onda, con la frase di Seneca: È perché non osiamo che è difficile."
     }
   ]
 }
