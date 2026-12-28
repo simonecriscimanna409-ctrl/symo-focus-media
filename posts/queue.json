@@ -222,8 +222,10 @@
     {
       "id": "cavallo-redini",
       "file": "posts/s_cavallo-redini.jpg",
-      "status": "scheduled",
+      "status": "published",
       "scheduled_for": "2026-12-28T20:45 Europe/Rome",
+      "published_at": "2026-12-28T19:45:52+00:00",
+      "permalink": "https://www.instagram.com/p/DhgSOw5mbTE/",
       "caption": "Il talento corre. Ma da solo non sa dove andare.\n\nSalvalo per il giorno in cui non hai voglia.\n\n#disciplina #mindset #costanza",
       "alt_text": "Statua di un uomo che tiene un cavallo alato, con la scritta: Il talento è il cavallo. La disciplina sono le redini."
     },
