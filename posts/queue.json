@@ -232,8 +232,10 @@
     {
       "id": "leone-re",
       "file": "posts/s_leone-re.jpg",
-      "status": "scheduled",
+      "status": "published",
       "scheduled_for": "2026-12-29T20:45 Europe/Rome",
+      "published_at": "2026-12-29T19:46:04+00:00",
+      "permalink": "https://www.instagram.com/p/Dhi3DPEiY7h/",
       "caption": "Quando ti senti arrivato, hai già iniziato a scendere.\n\nTu di cosa hai ancora fame?\n\n#mindset #disciplina #costanza",
       "alt_text": "Leone che guarda in alto, con la scritta: Anche il re ha fame. Per questo resta re."
     },
