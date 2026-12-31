@@ -242,8 +242,10 @@
   {
    "id": "citta-focus",
    "file": "posts/s_citta-focus.jpg",
-   "status": "scheduled",
+   "status": "published",
    "scheduled_for": "2026-12-31T13:00 Europe/Rome",
+   "published_at": "2026-12-31T12:01:07+00:00",
+   "permalink": "https://www.instagram.com/p/DhnLbP0INMb/",
    "caption": "Stanotte tutti faranno dieci promesse. Tu scegline una.\n\nScrivila nei commenti.\n\n#focus #mindset #disciplina",
    "alt_text": "Auto in corsa di notte davanti a un palazzo illuminato, con la scritta: Tutto corre. Tu guarda una cosa sola."
   },
