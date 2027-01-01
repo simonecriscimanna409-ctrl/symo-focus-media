@@ -293,6 +293,21 @@
    "theme": "focus",
    "caption": "Sei cose all'80% fanno zero.\n\nL'ultimo 20% è il pezzo che non piace a nessuno ed è l'unico che qualcuno vede davvero. Tu quante cose aperte hai adesso?\n\nSalva il post e chiudine una entro stasera.\n\n#focus #produttività #disciplina",
    "angolo": "cose lasciate all'80%, regola: niente di nuovo finche' una non e' chiusa"
+  },
+  {
+   "id": "mollare",
+   "type": "carousel",
+   "files": [
+    "posts/2027-01-02-mollare-1.jpg",
+    "posts/2027-01-02-mollare-2.jpg",
+    "posts/2027-01-02-mollare-3.jpg",
+    "posts/2027-01-02-mollare-4.jpg",
+    "posts/2027-01-02-mollare-5.jpg",
+    "posts/2027-01-02-mollare-6.jpg"
+   ],
+   "status": "scheduled",
+   "scheduled_for": "2027-01-02T20:45 Europe/Rome",
+   "caption": "Salvale per il giorno in cui vuoi mollare.\n\nQuale ti serve oggi?\n\n#mindset #disciplina #focus"
   }
  ]
 }
